@@ -12,7 +12,7 @@ Building backend systems with Java & Spring Boot, and frontends with Angular.
 **Frontend:** Angular · TypeScript · JavaScript · HTML5 · CSS3  
 **Database:** PostgreSQL · H2  
 **Testing:** JUnit, Mockito 
-**Tools:** Git · GitHub · GitLab · Postman · IntelliJ / VS Code · JIRA  
+**Tools:** Git · GitHub · GitLab · Postman · IntelliJ / VS Code · JIRA · Docker
 
 **Worked with at TCS:** AWS S3 (async data retrieval with CompletableFuture)  
 **Currently learning:** Spring Security + JWT · JUnit/Mockito · Docker · GitHub Actions · SQL · AWS fundamentals
