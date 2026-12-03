@@ -15,7 +15,7 @@ Building backend systems with Java & Spring Boot, and frontends with Angular.
 **Tools:** Git · GitHub · GitLab · Postman · IntelliJ / VS Code · JIRA · Docker
 
 **Worked with at TCS:** AWS S3 (async data retrieval with CompletableFuture)  
-**Currently learning:** Spring Security + JWT · JUnit/Mockito · Docker · GitHub Actions · SQL · AWS fundamentals
+**Currently learning:** Spring Security + JWT · GitHub Actions · SQL · AWS fundamentals
 
 
 ## 💼 What I've delivered at TCS
