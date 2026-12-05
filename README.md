@@ -2,10 +2,10 @@
 
 # Hi, I'm Amruta 👋
 
-**Java Full Stack Developer** | 1.3+ years at Tata Consultancy Services  
+**Java Full Stack Developer** | 1.3 years at Tata Consultancy Services(TCS)  
 Building backend systems with Java & Spring Boot, and frontends with Angular.
 
-📍 Bengaluru · Open to Java Full Stack / SDE roles · Immediate joiner
+📍 Bengaluru · Open to Java Full Stack / Software Engineer roles · Immediate joiner
 
 ## 🛠 Tech Stack
 **Backend:** Java 8+ · Spring Boot · Spring Data JPA · Hibernate · REST APIs design · Maven  
